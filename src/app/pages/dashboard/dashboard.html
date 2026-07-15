@@ -35,7 +35,10 @@
         <tbody>
           <tr *ngFor="let url of urls">
             <td>
-              <a [href]="'http://localhost:5000/' + url.code" target="_blank">
+              <a
+                [href]="'https://url-shortner-backend-x76p.onrender.com/' + url.code"
+                target="_blank"
+              >
                 {{ url.code }}
               </a>
             </td>
